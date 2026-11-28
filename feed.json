@@ -2,6 +2,231 @@
   "clipsFolder": "clips/",
   "albums": [
     {
+      "id": "sports-day-2",
+      "title": "OPEN DAY",
+      "date": "2026-11-28",
+      "folder": "photos/sports-day-2/",
+      "photos": [
+        {
+          "file": "mx0mqesvh32.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883610992
+        },
+        {
+          "file": "mx0mqf1zqqc.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883611319
+        },
+        {
+          "file": "mx0mqf9t8tb.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883611601
+        },
+        {
+          "file": "mx0mqfhpjdw.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883611886
+        },
+        {
+          "file": "mx0mqghwmyh.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883613189
+        },
+        {
+          "file": "mx0mqi2kbyx.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883615229
+        },
+        {
+          "file": "mx0mqj0jr8h.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883616452
+        },
+        {
+          "file": "mx0mqjz1flm.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883617693
+        },
+        {
+          "file": "mx0mqlill19.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883619694
+        },
+        {
+          "file": "mx0mqmch1kt.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883620769
+        },
+        {
+          "file": "mx0mqpfs45c.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883624777
+        },
+        {
+          "file": "mx0mqqhcj73.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883626128
+        },
+        {
+          "file": "mx0mqriq8fc.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883627474
+        },
+        {
+          "file": "mx0mqs6fid4.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883628328
+        },
+        {
+          "file": "mx0mqsmwsrc.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883628921
+        },
+        {
+          "file": "mx0mqt4md8i.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883629558
+        },
+        {
+          "file": "mx0mqtfl9k2.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883629954
+        },
+        {
+          "file": "mx0mquooe0k.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883631576
+        },
+        {
+          "file": "mx0mqv5pvwf.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883632194
+        },
+        {
+          "file": "mx0mqvv6kzl.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883633110
+        },
+        {
+          "file": "mx0mqx6q2pu.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883634818
+        },
+        {
+          "file": "mx0mqy2111t.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883636158
+        },
+        {
+          "file": "mx0mqyju89w.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883636586
+        },
+        {
+          "file": "mx0mqzqjvgc.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883638124
+        },
+        {
+          "file": "mx0mr0jgx6z.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883639164
+        },
+        {
+          "file": "mx0mr12oepw.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883639856
+        },
+        {
+          "file": "mx0mr1m3jh1.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883640556
+        },
+        {
+          "file": "mx0mr2bf6ek.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883641467
+        },
+        {
+          "file": "mx0mr3s3tjr.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883643364
+        },
+        {
+          "file": "mx0mr5u8fi1.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883646033
+        },
+        {
+          "file": "mx0mr82vteg.jpg",
+          "caption": "",
+          "comment": "",
+          "taken": "2026-11-28T18:33",
+          "added": 1795883648935
+        }
+      ]
+    },
+    {
       "id": "staff-sabbath",
       "title": "STAFF SABBATH",
       "date": "2026-11-19",
