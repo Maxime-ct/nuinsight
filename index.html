@@ -266,10 +266,12 @@ body.is-admin main{padding:0}
 /* ================= redesign: "contact sheet" =================
    paper + ink + one safelight-red accent; serif headlines, mono labels; frame numbers and roll numbers like a photo lab */
 :root{
-  --bg:#ece7dd; --fg:#16130f; --mute:#766f64; --line:#cdc5b6; --soft:#e1dacb; --acc:#4c2a85; --acc-t:#4c2a85;
+  --bg:#ece7dd; --fg:#16130f; --mute:#766f64; --line:#cdc5b6; --soft:#e1dacb; --acc:#7440e0; --acc-t:#6a35d6;
   --serif:"Instrument Serif","Times New Roman",serif; --mono:"DM Mono",ui-monospace,Menlo,monospace; --sans:"Hanken Grotesk",system-ui,sans-serif;
 }
-:root[data-theme="dark"]{ --bg:#0f0d0b; --fg:#ece7dd; --mute:#8d867a; --line:#2b2723; --soft:#1a1713; --acc:#7a56c4; --acc-t:#b9a2e8; }
+:root[data-theme="dark"]{ --bg:#0f0d0b; --fg:#ece7dd; --mute:#8d867a; --line:#2b2723; --soft:#1a1713; --acc:#9468f2; --acc-t:#cdb6ff; }
+:root[data-theme="dark"] #progress{box-shadow:0 0 12px 1px var(--acc)}
+:root[data-theme="dark"] .pill:hover,:root[data-theme="dark"] .months a.on{box-shadow:0 0 16px -2px var(--acc)}
 body{font:400 15px/1.55 var(--sans);font-stretch:100%}
 body::before{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;opacity:.08;mix-blend-mode:multiply;
   background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
