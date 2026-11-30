@@ -142,9 +142,11 @@ WM.src = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAABP
 $("#wm").checked = localStorage.getItem("ni-wm") !== "off";
 $("#wm").onchange = (e) => { try { localStorage.setItem("ni-wm", e.target.checked ? "on" : "off"); } catch (x) {} };
 
+let lastDims = [0, 0];
 async function shrink(file) {
   const bmp = await createImageBitmap(file), max = 1600, k = Math.min(1, max / Math.max(bmp.width, bmp.height));
   const c = document.createElement("canvas"); c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+  lastDims = [c.width, c.height];
   const ctx = c.getContext("2d");
   ctx.drawImage(bmp, 0, 0, c.width, c.height);
   if ($("#wm").checked && WM.naturalWidth) {
@@ -169,7 +171,7 @@ async function addPhotos(files) {
       const blob = await shrink(f);
       const name = Date.now().toString(36) + Math.random().toString(36).slice(2, 5) + ".jpg";
       pending[a.folder + name] = blob; previews[a.folder + name] = URL.createObjectURL(blob);
-      a.photos.push({ file: name, caption: "", comment: "", taken: stamp(f.lastModified), added: Date.now() });
+      a.photos.push({ file: name, caption: "", comment: "", taken: stamp(f.lastModified), added: Date.now(), w: lastDims[0], h: lastDims[1] });
     } catch (e) { status("Could not read " + f.name, "bad"); }
   }
   touch(); status(connected ? "Ready to publish" : "Connect to GitHub to publish", connected ? "ok" : "bad"); draw();
