@@ -556,7 +556,7 @@ function build(site) {
 SITE = site; PHOTOS = [];
 ALBUMS = (SITE.albums || []).map((a) => {
   const album = { ...a, dateObj: new Date(a.date + "T09:00") };
-  album.photos = (a.photos || []).map((p, i) => {
+  album.photos = (a.photos || []).filter((p) => !p.hidden).map((p, i) => {
     const photo = {
       id: a.id + "~" + p.file,
       album: a.id,
